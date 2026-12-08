@@ -1,0 +1,362 @@
+/* Basic page settings */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #29231f;
+    background-color: #fffaf4;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #fffaf4;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h2 {
+    margin: 0;
+    color: #39251b;
+    font-size: 22px;
+}
+
+.logo h2 span {
+    color: #c45b2b;
+}
+
+.logo p {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: #76675e;
+}
+
+nav a {
+    color: #39251b;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #c45b2b;
+}
+
+/* Main banner */
+.hero {
+    height: 520px;
+    min-height: 520px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(rgba(30, 20, 14, 0.55), rgba(30, 20, 14, 0.55)),
+        url("https://upload.wikimedia.org/wikipedia/commons/7/71/Aloo_Corn_Frankie_Roll.jpg");
+    background-size: cover;
+    background-position: center 48%;
+    background-repeat: no-repeat;
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.small-heading {
+    color: #d76b35;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin: 12px 0;
+}
+
+.hero-text p {
+    max-width: 450px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c45b2b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background-color: #9e421d;
+}
+
+.text-link {
+    color: white;
+    margin-left: 18px;
+}
+
+/* Common section settings */
+.section {
+    padding: 75px 8%;
+}
+
+.section h2 {
+    color: #39251b;
+    font-size: 34px;
+    margin: 8px 0 15px;
+}
+
+/* About section */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image,
+.about-text {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    display: block;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+}
+
+.about-text p {
+    color: #65584f;
+}
+
+/* Menu section */
+.menu {
+    background-color: #f4e9dc;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading > p {
+    color: #71635a;
+}
+
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.menu-card {
+    background-color: white;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-text {
+    padding: 15px;
+}
+
+.food-type {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 3px 8px;
+    border-radius: 3px;
+    margin-bottom: 8px;
+}
+
+.veg {
+    color: #236b35;
+    background-color: #e5f4e7;
+}
+
+.non-veg {
+    color: #9c3428;
+    background-color: #fae8e5;
+}
+
+.card-text h3 {
+    color: #39251b;
+    margin: 0 0 5px;
+}
+
+.card-text p {
+    color: #71635a;
+    font-size: 14px;
+    margin: 0;
+}
+
+.menu-note {
+    text-align: center;
+    font-size: 13px;
+    color: #71635a;
+    margin-top: 25px;
+}
+
+/* Highlight section */
+.highlight {
+    background-color: #3c281d;
+    color: white;
+    text-align: center;
+    padding: 65px 8%;
+}
+
+.highlight h2 {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.button-light {
+    background-color: #fffaf4;
+    color: #39251b;
+}
+
+.button-light:hover {
+    background-color: #e9d9c8;
+}
+
+/* Contact section */
+.contact-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 30px;
+    border-radius: 7px;
+}
+
+.contact-box div {
+    flex: 1;
+    min-width: 180px;
+}
+
+.contact-box h3 {
+    color: #c45b2b;
+}
+
+.contact-box p {
+    color: #65584f;
+}
+
+.contact-box a {
+    color: #a44822;
+}
+
+/* Footer */
+footer {
+    background-color: #241912;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    margin: 0;
+}
+
+.footer-small {
+    color: #c9b9ac;
+    font-size: 12px;
+}
+
+/* Mobile screen styling */
+@media screen and (max-width: 800px) {
+    header {
+        text-align: center;
+        justify-content: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    .hero {
+        height: 440px;
+        min-height: 440px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .menu-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .section {
+        padding: 50px 6%;
+    }
+
+    .hero {
+        height: 400px;
+        min-height: 400px;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .menu-card img {
+        height: 210px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .menu-list {
+        grid-template-columns: 1fr;
+    }
+
+    .text-link {
+        display: inline-block;
+        margin-left: 0;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+}

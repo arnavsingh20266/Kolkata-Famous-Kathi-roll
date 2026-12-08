@@ -1,0 +1,39 @@
+PROJECT SUMMARY - KOLKATA FAMOUS KATI ROLL
+
+1. Business brief
+Kolkata Famous Kati Roll is a local quick-bite outlet listed near Kristu Jayanti
+College in Kothanur, Bengaluru. This student website prototype introduces the
+business as a place to explore Kolkata-style rolls.
+
+2. Website goals
+- Introduce the outlet to nearby students and residents.
+- Show vegetarian, egg and chicken roll examples.
+- Make the location and phone contact easy to find.
+- Keep the layout clear on desktop and mobile screens.
+
+3. Target audience
+Students near Kristu Jayanti College, residents of Kothanur and K. Narayanapura,
+and people looking for a quick snack nearby.
+
+4. Features
+Home, About, Menu and Contact sections; food photographs with alt text; menu cards;
+click-to-call phone link; Google Maps search link; responsive layout.
+
+5. Design preferences
+Warm cream, brown and orange colours with a simple readable Arial font. Menu
+photographs use a consistent display size so the cards line up neatly.
+
+6. Tools
+HTML, CSS, Visual Studio Code, Google Chrome and GitHub Pages.
+
+7. Notes and limitations
+The food images are reference photographs from Wikimedia Commons, not confirmed
+photographs of this restaurant's own dishes. The sample roll names and descriptions
+are illustrative. Confirm the actual menu, ingredients, prices, opening hours,
+contact details and address with the owner before publishing.
+
+8. Live website link
+To be added after publishing with GitHub Pages.
+
+9. Source code repository
+To be added after uploading the project to GitHub.
