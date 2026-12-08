@@ -1,4 +1,4 @@
-KOLKATA FAMOUS KATI ROLL - STUDENT WEBSITE PROJECT
+KOLKATA FAMOUS KATHI ROLL - STUDENT WEBSITE PROJECT
 ==================================================
 
 Files
@@ -45,4 +45,4 @@ Important before publishing
 This is a student website prototype. Confirm the restaurant's actual menu,
 prices, ingredients, opening hours, contact details and address with the owner.
 Replace reference food photographs with the owner's own photographs if possible.
-Get the owner's permission before presenting this as the official website.
+
